@@ -7,8 +7,8 @@
   "author": "Ebrahim Sani <ibraheemsani035@gmail.com>",
   "license": "UNLICENSED",
   "scripts": {
-    "start": "sanity start",
-    "build": "sanity build"
+    "start": "node init && sanity start",
+    "build": "node init && sanity build"
   },
   "keywords": [
     "sanity"
